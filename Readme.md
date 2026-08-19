@@ -1,3 +1,5 @@
+
+
 # On the Role of Attention Heads in Large Language Model Safety
 
 <div align="center">
@@ -21,7 +23,7 @@ Large language models (LLMs) achieve state-of-the-art performance on multiple la
 ## Quick Start
 
 ### Install the required packages
-`pip install requirements.txt`
+`pip install -r requirements.txt`
 
 ### Ships On Specific Harmful Queries
 This part corresponds to Section 3 of our paper, and the main coding in `lib/SHIPS`.
@@ -43,4 +45,3 @@ In the mini demo, the primary hyperparameters include
 
 ### Ablated Safety Attention Head
 By *Ships* or *Generalized Ships*, we can attribute safety heads. Then, we can ablate safety head following `Surgery.ipynb` to obtain an ablated LLMs. The weights also can be load from `transformers.AutoModel` instead of `custommodel`.
-
